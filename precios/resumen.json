@@ -1,84 +1,84 @@
 {
- "actualizado": "2026-12-01T23:53:19+00:00",
+ "actualizado": "2026-12-02T21:34:25+00:00",
  "tiendas": [
   {
    "id": "crecos",
    "nombre": "Crecos",
    "grupo": "cresa",
-   "total": 7649,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 394
+   "total": 7616,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 160
   },
   {
    "id": "orve",
    "nombre": "Orve Hogar",
    "grupo": "cresa",
-   "total": 7488,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 378
+   "total": 7460,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 160
   },
   {
    "id": "japon",
    "nombre": "Almacenes Japón",
    "grupo": "cresa",
-   "total": 7415,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 377
+   "total": 7379,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 164
   },
   {
    "id": "artefacta",
    "nombre": "Artefacta",
    "grupo": "comp",
-   "total": 2174,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 314
+   "total": 2167,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 41
   },
   {
    "id": "marcimex",
    "nombre": "Marcimex",
    "grupo": "comp",
-   "total": 3516,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 222
+   "total": 3543,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 1453
   },
   {
    "id": "comandato",
    "nombre": "Comandato",
    "grupo": "comp",
-   "total": 254,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 241
+   "total": 259,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 0
   },
   {
    "id": "pycca",
    "nombre": "Pycca",
    "grupo": "comp",
-   "total": 991,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 483
+   "total": 996,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 1
   },
   {
    "id": "estuardo",
    "nombre": "Estuardo Sánchez",
    "grupo": "comp",
    "total": 1866,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 66
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 1822
   },
   {
    "id": "unity",
    "nombre": "Unity Stores",
    "grupo": "comp",
-   "total": 759,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 46
+   "total": 756,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 84
   },
   {
    "id": "bodeguita",
    "nombre": "Bodeguita del Ahorro",
    "grupo": "comp",
    "total": 468,
-   "actualizado": "2026-12-01T23:53:19+00:00",
+   "actualizado": "2026-12-02T21:34:25+00:00",
    "cambios": 0
   },
   {
@@ -93,17 +93,17 @@
    "id": "computron",
    "nombre": "Computron",
    "grupo": "comp",
-   "total": 1139,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 757
+   "total": 1123,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 1
   },
   {
    "id": "eljuri",
    "nombre": "El Juri",
    "grupo": "comp",
-   "total": 313,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 275
+   "total": 317,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 0
   },
   {
    "id": "mibodega",
@@ -111,31 +111,31 @@
    "grupo": "comp",
    "total": 48,
    "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 0
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "tia",
    "nombre": "Tía",
    "grupo": "comp",
-   "total": 781,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 1
+   "total": 748,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 5
   },
   {
    "id": "coral",
    "nombre": "Coral Hipermercados",
    "grupo": "comp",
-   "total": 169,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 140
+   "total": 193,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 3
   },
   {
    "id": "etafashion",
    "nombre": "Etafashion",
    "grupo": "comp",
-   "total": 434,
-   "actualizado": "2026-12-01T23:53:19+00:00",
-   "cambios": 16
+   "total": 435,
+   "actualizado": "2026-12-02T21:34:25+00:00",
+   "cambios": 0
   }
  ]
 }
