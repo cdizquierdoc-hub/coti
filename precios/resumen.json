@@ -1,109 +1,109 @@
 {
- "actualizado": "2026-12-10T22:43:06+00:00",
+ "actualizado": "2026-12-11T12:02:17+00:00",
  "tiendas": [
   {
    "id": "crecos",
    "nombre": "Crecos",
    "grupo": "cresa",
-   "total": 7760,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 63
+   "total": 7747,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 7
   },
   {
    "id": "orve",
    "nombre": "Orve Hogar",
    "grupo": "cresa",
-   "total": 7598,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 68
+   "total": 7580,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 11
   },
   {
    "id": "japon",
    "nombre": "Almacenes Japón",
    "grupo": "cresa",
-   "total": 7524,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 58
+   "total": 7507,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 9
   },
   {
    "id": "artefacta",
    "nombre": "Artefacta",
    "grupo": "comp",
-   "total": 2127,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 19
+   "total": 2122,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 5
   },
   {
    "id": "marcimex",
    "nombre": "Marcimex",
    "grupo": "comp",
    "total": 3515,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 18
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 0
   },
   {
    "id": "comandato",
    "nombre": "Comandato",
    "grupo": "comp",
    "total": 278,
-   "actualizado": "2026-12-10T22:43:06+00:00",
+   "actualizado": "2026-12-11T12:02:17+00:00",
    "cambios": 0
   },
   {
    "id": "pycca",
    "nombre": "Pycca",
    "grupo": "comp",
-   "total": 1024,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 3
+   "total": 1031,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 0
   },
   {
    "id": "estuardo",
    "nombre": "Estuardo Sánchez",
    "grupo": "comp",
-   "total": 1880,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 3
+   "total": 1882,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 2
   },
   {
    "id": "unity",
    "nombre": "Unity Stores",
    "grupo": "comp",
    "total": 760,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 102
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 52
   },
   {
    "id": "bodeguita",
    "nombre": "Bodeguita del Ahorro",
    "grupo": "comp",
    "total": 467,
-   "actualizado": "2026-12-10T22:43:06+00:00",
+   "actualizado": "2026-12-11T12:02:17+00:00",
    "cambios": 0
   },
   {
    "id": "bestpc",
    "nombre": "BestPC",
    "grupo": "comp",
-   "total": 127,
-   "actualizado": "2026-11-14T19:14:00+00:00",
-   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
+   "total": 239,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 28
   },
   {
    "id": "computron",
    "nombre": "Computron",
    "grupo": "comp",
-   "total": 1110,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 10
+   "total": 1111,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 0
   },
   {
    "id": "eljuri",
    "nombre": "El Juri",
    "grupo": "comp",
-   "total": 378,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 1
+   "total": 376,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 2
   },
   {
    "id": "mibodega",
@@ -111,31 +111,31 @@
    "grupo": "comp",
    "total": 48,
    "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 0
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "tia",
    "nombre": "Tía",
    "grupo": "comp",
-   "total": 764,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 0
+   "total": 762,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 12
   },
   {
    "id": "coral",
    "nombre": "Coral Hipermercados",
    "grupo": "comp",
-   "total": 167,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 1
+   "total": 192,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 0
   },
   {
    "id": "etafashion",
    "nombre": "Etafashion",
    "grupo": "comp",
-   "total": 430,
-   "actualizado": "2026-12-10T22:43:06+00:00",
-   "cambios": 15
+   "total": 415,
+   "actualizado": "2026-12-11T12:02:17+00:00",
+   "cambios": 0
   }
  ]
 }
