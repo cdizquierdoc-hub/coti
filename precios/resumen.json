@@ -1,36 +1,36 @@
 {
- "actualizado": "2026-12-19T17:04:29+00:00",
+ "actualizado": "2026-12-19T20:16:03+00:00",
  "tiendas": [
   {
    "id": "crecos",
    "nombre": "Crecos",
    "grupo": "cresa",
-   "total": 7462,
-   "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 88
+   "total": 7459,
+   "actualizado": "2026-12-19T20:16:03+00:00",
+   "cambios": 2
   },
   {
    "id": "orve",
    "nombre": "Orve Hogar",
    "grupo": "cresa",
-   "total": 7333,
-   "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 87
+   "total": 7328,
+   "actualizado": "2026-12-19T20:16:03+00:00",
+   "cambios": 3
   },
   {
    "id": "japon",
    "nombre": "Almacenes Japón",
    "grupo": "cresa",
-   "total": 7273,
-   "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 87
+   "total": 7269,
+   "actualizado": "2026-12-19T20:16:03+00:00",
+   "cambios": 3
   },
   {
    "id": "artefacta",
    "nombre": "Artefacta",
    "grupo": "comp",
    "total": 2032,
-   "actualizado": "2026-12-19T17:04:29+00:00",
+   "actualizado": "2026-12-19T20:16:03+00:00",
    "cambios": 0
   },
   {
@@ -38,23 +38,23 @@
    "nombre": "Marcimex",
    "grupo": "comp",
    "total": 3436,
-   "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 9
+   "actualizado": "2026-12-19T20:16:03+00:00",
+   "cambios": 4
   },
   {
    "id": "comandato",
    "nombre": "Comandato",
    "grupo": "comp",
-   "total": 304,
-   "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 1
+   "total": 302,
+   "actualizado": "2026-12-19T20:16:03+00:00",
+   "cambios": 0
   },
   {
    "id": "pycca",
    "nombre": "Pycca",
    "grupo": "comp",
-   "total": 1047,
-   "actualizado": "2026-12-19T17:04:29+00:00",
+   "total": 1054,
+   "actualizado": "2026-12-19T20:16:03+00:00",
    "cambios": 0
   },
   {
@@ -62,15 +62,15 @@
    "nombre": "Estuardo Sánchez",
    "grupo": "comp",
    "total": 1880,
-   "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 21
+   "actualizado": "2026-12-19T20:16:03+00:00",
+   "cambios": 11
   },
   {
    "id": "unity",
    "nombre": "Unity Stores",
    "grupo": "comp",
    "total": 750,
-   "actualizado": "2026-12-19T17:04:29+00:00",
+   "actualizado": "2026-12-19T20:16:03+00:00",
    "cambios": 0
   },
   {
@@ -79,7 +79,7 @@
    "grupo": "comp",
    "total": 451,
    "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 0
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "bestpc",
@@ -87,7 +87,7 @@
    "grupo": "comp",
    "total": 239,
    "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 0
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "computron",
@@ -95,15 +95,15 @@
    "grupo": "comp",
    "total": 1118,
    "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 6
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "eljuri",
    "nombre": "El Juri",
    "grupo": "comp",
-   "total": 402,
-   "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 2
+   "total": 395,
+   "actualizado": "2026-12-19T20:16:03+00:00",
+   "cambios": 0
   },
   {
    "id": "mibodega",
@@ -111,7 +111,7 @@
    "grupo": "comp",
    "total": 48,
    "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 0
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "tia",
@@ -119,7 +119,7 @@
    "grupo": "comp",
    "total": 746,
    "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 0
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "coral",
@@ -127,14 +127,14 @@
    "grupo": "comp",
    "total": 219,
    "actualizado": "2026-12-19T17:04:29+00:00",
-   "cambios": 2
+   "aviso": "No respondió en el último escaneo; se muestran los datos anteriores."
   },
   {
    "id": "etafashion",
    "nombre": "Etafashion",
    "grupo": "comp",
    "total": 393,
-   "actualizado": "2026-12-19T17:04:29+00:00",
+   "actualizado": "2026-12-19T20:16:03+00:00",
    "cambios": 0
   }
  ]
