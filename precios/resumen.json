@@ -1,60 +1,60 @@
 {
- "actualizado": "2026-12-22T19:19:40+00:00",
+ "actualizado": "2026-12-23T00:29:22+00:00",
  "tiendas": [
   {
    "id": "crecos",
    "nombre": "Crecos",
    "grupo": "cresa",
-   "total": 7075,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 166
+   "total": 7018,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 1
   },
   {
    "id": "orve",
    "nombre": "Orve Hogar",
    "grupo": "cresa",
-   "total": 6960,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 160
+   "total": 6902,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 6
   },
   {
    "id": "japon",
    "nombre": "Almacenes Japón",
    "grupo": "cresa",
-   "total": 6901,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 160
+   "total": 6846,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 6
   },
   {
    "id": "artefacta",
    "nombre": "Artefacta",
    "grupo": "comp",
-   "total": 2056,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 99
+   "total": 2062,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 9
   },
   {
    "id": "marcimex",
    "nombre": "Marcimex",
    "grupo": "comp",
-   "total": 3264,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 30
+   "total": 3251,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 1
   },
   {
    "id": "comandato",
    "nombre": "Comandato",
    "grupo": "comp",
-   "total": 305,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 0
+   "total": 308,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 5
   },
   {
    "id": "pycca",
    "nombre": "Pycca",
    "grupo": "comp",
-   "total": 1053,
-   "actualizado": "2026-12-22T19:19:40+00:00",
+   "total": 1060,
+   "actualizado": "2026-12-23T00:29:22+00:00",
    "cambios": 0
   },
   {
@@ -62,23 +62,23 @@
    "nombre": "Estuardo Sánchez",
    "grupo": "comp",
    "total": 1896,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 24
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 0
   },
   {
    "id": "unity",
    "nombre": "Unity Stores",
    "grupo": "comp",
    "total": 750,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 0
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 2
   },
   {
    "id": "bodeguita",
    "nombre": "Bodeguita del Ahorro",
    "grupo": "comp",
-   "total": 447,
-   "actualizado": "2026-12-22T19:19:40+00:00",
+   "total": 446,
+   "actualizado": "2026-12-23T00:29:22+00:00",
    "cambios": 0
   },
   {
@@ -86,56 +86,56 @@
    "nombre": "BestPC",
    "grupo": "comp",
    "total": 238,
-   "actualizado": "2026-12-22T19:19:40+00:00",
+   "actualizado": "2026-12-23T00:29:22+00:00",
    "cambios": 0
   },
   {
    "id": "computron",
    "nombre": "Computron",
    "grupo": "comp",
-   "total": 1104,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 1
+   "total": 1103,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 0
   },
   {
    "id": "eljuri",
    "nombre": "El Juri",
    "grupo": "comp",
    "total": 410,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 6
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 0
   },
   {
    "id": "mibodega",
    "nombre": "Mi Bodega",
    "grupo": "comp",
    "total": 48,
-   "actualizado": "2026-12-22T19:19:40+00:00",
+   "actualizado": "2026-12-23T00:29:22+00:00",
    "cambios": 0
   },
   {
    "id": "tia",
    "nombre": "Tía",
    "grupo": "comp",
-   "total": 728,
-   "actualizado": "2026-12-22T19:19:40+00:00",
+   "total": 729,
+   "actualizado": "2026-12-23T00:29:22+00:00",
    "cambios": 0
   },
   {
    "id": "coral",
    "nombre": "Coral Hipermercados",
    "grupo": "comp",
-   "total": 233,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 1
+   "total": 218,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 0
   },
   {
    "id": "etafashion",
    "nombre": "Etafashion",
    "grupo": "comp",
-   "total": 386,
-   "actualizado": "2026-12-22T19:19:40+00:00",
-   "cambios": 7
+   "total": 391,
+   "actualizado": "2026-12-23T00:29:22+00:00",
+   "cambios": 6
   }
  ]
 }
