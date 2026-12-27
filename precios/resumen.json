@@ -1,28 +1,28 @@
 {
- "actualizado": "2026-12-27T19:46:46+00:00",
+ "actualizado": "2026-12-27T23:53:38+00:00",
  "tiendas": [
   {
    "id": "crecos",
    "nombre": "Crecos",
    "grupo": "cresa",
-   "total": 6936,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 6931,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "orve",
    "nombre": "Orve Hogar",
    "grupo": "cresa",
-   "total": 6825,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 6821,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "japon",
    "nombre": "Almacenes Japón",
    "grupo": "cresa",
-   "total": 6764,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 6759,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
@@ -30,39 +30,39 @@
    "nombre": "Artefacta",
    "grupo": "comp",
    "total": 2049,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "marcimex",
    "nombre": "Marcimex",
    "grupo": "comp",
-   "total": 3176,
-   "actualizado": "2026-12-27T19:46:46+00:00",
-   "cambios": 1
+   "total": 3175,
+   "actualizado": "2026-12-27T23:53:38+00:00",
+   "cambios": 0
   },
   {
    "id": "comandato",
    "nombre": "Comandato",
    "grupo": "comp",
-   "total": 309,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 308,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "pycca",
    "nombre": "Pycca",
    "grupo": "comp",
-   "total": 1080,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 1079,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "estuardo",
    "nombre": "Estuardo Sánchez",
    "grupo": "comp",
-   "total": 1885,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 1884,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
@@ -70,15 +70,15 @@
    "nombre": "Unity Stores",
    "grupo": "comp",
    "total": 746,
-   "actualizado": "2026-12-27T19:46:46+00:00",
-   "cambios": 6
+   "actualizado": "2026-12-27T23:53:38+00:00",
+   "cambios": 5
   },
   {
    "id": "bodeguita",
    "nombre": "Bodeguita del Ahorro",
    "grupo": "comp",
    "total": 444,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
@@ -86,23 +86,23 @@
    "nombre": "BestPC",
    "grupo": "comp",
    "total": 237,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "computron",
    "nombre": "Computron",
    "grupo": "comp",
-   "total": 1095,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 1094,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "eljuri",
    "nombre": "El Juri",
    "grupo": "comp",
-   "total": 419,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 418,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
@@ -110,15 +110,15 @@
    "nombre": "Mi Bodega",
    "grupo": "comp",
    "total": 48,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
    "id": "tia",
    "nombre": "Tía",
    "grupo": "comp",
-   "total": 696,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "total": 700,
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
@@ -126,7 +126,7 @@
    "nombre": "Coral Hipermercados",
    "grupo": "comp",
    "total": 306,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   },
   {
@@ -134,7 +134,7 @@
    "nombre": "Etafashion",
    "grupo": "comp",
    "total": 380,
-   "actualizado": "2026-12-27T19:46:46+00:00",
+   "actualizado": "2026-12-27T23:53:38+00:00",
    "cambios": 0
   }
  ]
