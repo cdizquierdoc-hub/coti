@@ -1,76 +1,76 @@
 {
- "actualizado": "2026-12-30T21:23:36+00:00",
+ "actualizado": "2026-12-31T02:41:56+00:00",
  "tiendas": [
   {
    "id": "crecos",
    "nombre": "Crecos",
    "grupo": "cresa",
-   "total": 6896,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 0
+   "total": 6907,
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 1
   },
   {
    "id": "orve",
    "nombre": "Orve Hogar",
    "grupo": "cresa",
-   "total": 6777,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 2
+   "total": 6794,
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 3
   },
   {
    "id": "japon",
    "nombre": "Almacenes Japón",
    "grupo": "cresa",
-   "total": 6714,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 0
+   "total": 6732,
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 1
   },
   {
    "id": "artefacta",
    "nombre": "Artefacta",
    "grupo": "comp",
-   "total": 1966,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "total": 2036,
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
    "id": "marcimex",
    "nombre": "Marcimex",
    "grupo": "comp",
-   "total": 3188,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 2
+   "total": 3185,
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 0
   },
   {
    "id": "comandato",
    "nombre": "Comandato",
    "grupo": "comp",
-   "total": 294,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "total": 302,
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
    "id": "pycca",
    "nombre": "Pycca",
    "grupo": "comp",
-   "total": 1103,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "total": 1102,
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
    "id": "estuardo",
    "nombre": "Estuardo Sánchez",
    "grupo": "comp",
-   "total": 1888,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 2
+   "total": 1776,
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 0
   },
   {
    "id": "unity",
    "nombre": "Unity Stores",
    "grupo": "comp",
-   "total": 678,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "total": 752,
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
@@ -78,31 +78,31 @@
    "nombre": "Bodeguita del Ahorro",
    "grupo": "comp",
    "total": 435,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
    "id": "bestpc",
    "nombre": "BestPC",
    "grupo": "comp",
-   "total": 211,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 0
+   "total": 181,
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 72
   },
   {
    "id": "computron",
    "nombre": "Computron",
    "grupo": "comp",
    "total": 1137,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 5
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 0
   },
   {
    "id": "eljuri",
    "nombre": "El Juri",
    "grupo": "comp",
-   "total": 402,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "total": 399,
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
@@ -110,23 +110,23 @@
    "nombre": "Mi Bodega",
    "grupo": "comp",
    "total": 48,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
    "id": "tia",
    "nombre": "Tía",
    "grupo": "comp",
-   "total": 682,
-   "actualizado": "2026-12-30T21:23:36+00:00",
-   "cambios": 1
+   "total": 677,
+   "actualizado": "2026-12-31T02:41:56+00:00",
+   "cambios": 4
   },
   {
    "id": "coral",
    "nombre": "Coral Hipermercados",
    "grupo": "comp",
    "total": 316,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   },
   {
@@ -134,7 +134,7 @@
    "nombre": "Etafashion",
    "grupo": "comp",
    "total": 347,
-   "actualizado": "2026-12-30T21:23:36+00:00",
+   "actualizado": "2026-12-31T02:41:56+00:00",
    "cambios": 0
   }
  ]
